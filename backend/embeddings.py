@@ -1,0 +1,28 @@
+"""
+Embedding model configuration.
+"""
+
+from functools import lru_cache
+
+from langchain_huggingface import HuggingFaceEmbeddings
+
+
+# ------------------------------------------------------------
+# Create embedding model
+# ------------------------------------------------------------
+
+@lru_cache(maxsize=1)
+def get_embeddings() -> HuggingFaceEmbeddings:
+    """
+    Load the embedding model once and reuse it.
+    """
+
+    return HuggingFaceEmbeddings(
+        model_name="sentence-transformers/all-MiniLM-L6-v2",
+        model_kwargs={
+            "device": "cpu",
+        },
+        encode_kwargs={
+            "normalize_embeddings": True,
+        },
+    )
