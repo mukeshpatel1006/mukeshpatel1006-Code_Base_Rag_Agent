@@ -2,8 +2,46 @@
 
 An AI-powered **Codebase RAG Agent** that analyzes GitHub repositories and answers questions about their source code using **LangChain, LangGraph, RAG, FAISS, Hugging Face Embeddings, Groq, and Streamlit**.
 
-The agent can search code, find files, inspect repository structure, read specific file sections, and generate answers based on the actual repository.
+## 🚀 Live Demo
 
+👉 **[Try the Codebase RAG Agent](https://mukeshpatel1006-codebaseragagentgit-fzd2llzvefz8s7vseyoole.streamlit.app/)**
+
+The application is deployed using **Streamlit Community Cloud**.
+
+### How to use the demo
+
+1. Open the live demo.
+2. Enter a public GitHub repository URL.
+3. Click **Analyze Repository**.
+4. Wait for the repository to be indexed.
+5. Ask questions about the codebase.
+6. The RAG Agent retrieves relevant code and generates an answer using the Groq LLM.
+
+### Example
+
+```text
+GitHub Repository URL
+        ↓
+Repository Analysis
+        ↓
+Code Chunking
+        ↓
+Embeddings
+        ↓
+FAISS Vector Store
+        ↓
+Retriever
+        ↓
+LangGraph Agent
+        ↓
+Groq LLM
+        ↓
+AI Answer
+```
+## 🔗 Project Links
+
+* **Live Demo:** https://mukeshpatel1006-codebaseragagentgit-fzd2llzvefz8s7vseyoole.streamlit.app/
+* **GitHub Repository:** https://github.com/mukeshpatel1006/mukeshpatel1006-Code_Base_Rag_Agent
 ---
 
 ## 🚀 Features
